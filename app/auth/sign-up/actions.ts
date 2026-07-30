@@ -7,7 +7,7 @@ export async function signUpWithEmail(
   _prevState: { error: string } | null,
   formData: FormData
 ) {
-  console.log("hoopla", process.env.HI)
+  console.log("hoopla", _prevState, formData)
 
   const email = formData.get('email') as string;
 

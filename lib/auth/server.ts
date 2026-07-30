@@ -7,5 +7,5 @@ export const auth = createNeonAuth({
     // sessionDataTtl: 300, // optional session_data cache TTL in seconds (default: 300)
   },
   // logLevel: 'silent', // disable Managed Better Auth logging
-  // logLevel: 'debug',  // verbose proxy/upstream logging
+  logLevel: 'debug',  // verbose proxy/upstream logging
 });
